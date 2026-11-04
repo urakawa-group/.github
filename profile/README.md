@@ -23,6 +23,8 @@ The main focus of this organization. Software for operating, monitoring and supp
 ### Web and infrastructure
 The group website, integrations and automation that connect the other tools.
 
+- **Demos:** interactive browser demos on spectroscopy, kinetics, reactors and instruments, at [urakawa-group.github.io/web-site-demos](https://urakawa-group.github.io/web-site-demos/).
+
 > [!NOTE]
 > **What about research code?** Models, simulations and analysis code from individual research projects usually stay in their authors' own repositories for now. If such code becomes shared and maintained by the group, it can move here under a `research-` prefix (see [Possible future prefixes](#possible-future-prefixes)).
 
