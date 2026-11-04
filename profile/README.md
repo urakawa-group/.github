@@ -9,7 +9,7 @@ This organization hosts the software and digital infrastructure that keeps our l
 | Repository | Package | Purpose |
 |---|---|---|
 | [urakawa-group/lab-data-parser](https://github.com/urakawa-group/lab-data-parser) | `lab_data_parser` | read and process raw instrument data |
-| [urakawa-group/web-site-demos](https://github.com/urakawa-group/web-site-demos) | – | interactive browser demos: spectroscopy, kinetics, reactors and instruments |
+| [urakawa-group/web-site-demos](https://github.com/urakawa-group/web-site-demos) | – | interactive browser demos: spectroscopy, kinetics, reactors and instruments ([open the demos](https://urakawa-group.github.io/web-site-demos/)) |
 
 ## Software
 
