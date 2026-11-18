@@ -20,6 +20,11 @@ The main focus of this organization. Software for operating, monitoring and supp
 - **Monitoring:** dashboards, logging and alarms that watch a running setup.
 - **Data processing:** instrument output parsers, data conversion, data cleaning and general-purpose data processing tools.
 
+### Teaching
+Course material and computer exams for the courses the group teaches. These repositories are private.
+
+- **Computer exams:** answer sheets, solutions and data for the CH3682A Reactors and Kinetics midterms.
+
 ### Web and infrastructure
 The group website, integrations and automation that connect the other tools.
 
@@ -39,8 +44,8 @@ The group website, integrations and automation that connect the other tools.
 
 | element | meaning | examples |
 |---|---|---|
-| `area` | where the software lives | `lab`, `web` |
-| `category` | what kind of software it is within that area | `control`, `monitoring`, `data`, `site`, `hooks` |
+| `area` | where the software lives | `lab`, `web`, `edu` |
+| `category` | what kind of software it is within that area; for `edu` the course | `control`, `monitoring`, `data`, `site`, `hooks`, `rk` |
 | `name` | the actual name of the project or setup | `parser`, `setup1` |
 | `part` | optional; one repository of a project that needs several | `gc-helper` |
 
@@ -64,6 +69,7 @@ The group website, integrations and automation that connect the other tools.
 | `lab-data-` | software that handles measured data after the fact: instrument file parsers, conversion, cleaning, processing | `lab-data-parser` |
 | `web-site-` | the group website and other public pages | `web-site-group` |
 | `web-hooks-` | integrations and automation between services: webhooks, bots, scheduled jobs, notifications | `web-hooks-teams` |
+| `edu-<course>-` | teaching material and computer exams for one course, with a short course name as category | `edu-rk-computer-exam` |
 
 > [!TIP]
 > None of these fit? Propose a new prefix in the same `<area>-<category>-` form **before** creating the repository, and add it to this table.
@@ -111,7 +117,16 @@ Please consult the README and contribution guidelines of the relevant repository
 
 ## Access and contact
 
-To get access to the organization or to a repository, contact **Julius Sommer** or **Manoj Coppens**.
+Most repositories are private. Being a member of the organization alone shows none of them; access goes through **teams**:
+
+| team | gives access to |
+|---|---|
+| `lab` | read access to all `lab-` repositories: set-up control, monitoring and lab data |
+| `edu` | read access to all `edu-` repositories: course material and computer exams |
+
+You need to be in at least the `lab` team to see all lab repositories, and in the `edu` team for the teaching ones. Write access comes from a child team per set-up or course, which inherits the read access of its parent. Members find the full team structure and list of repositories on the organization's members-only page.
+
+To join the organization or a team, contact **Julius Sommer** or **Manoj Coppens**.
 
 > [!NOTE]
 > For questions about a particular project, please contact its maintainers or open an issue in the corresponding repository.
