@@ -1,30 +1,31 @@
 # Urakawa Group
 
-Software of the Urakawa group, Catalysis Engineering, TU Delft: the programs that run and watch our experimental set-ups, the code that turns instrument output into data, our course material and a few public pages.
+Software of the Urakawa group, Catalysis Engineering, TU Delft: the programs that run our experimental set-ups and process their data, teaching material and a few public pages.
 
 ## Public repositories
 
 | Repository | Package | Purpose |
 |---|---|---|
 | [urakawa-group/lab-data-parser](https://github.com/urakawa-group/lab-data-parser) | `lab_data_parser` | read and process raw instrument data |
-| [urakawa-group/web-site-demos](https://github.com/urakawa-group/web-site-demos) | – | interactive browser demos: spectroscopy, kinetics, reactors and instruments ([open the demos](https://urakawa-group.github.io/web-site-demos/)) |
+| [urakawa-group/web-site-demos](https://github.com/urakawa-group/web-site-demos) | – | interactive browser demos on spectroscopy, kinetics, reactors and instruments |
+
+## Websites
+
+1. [Interactive demos](https://urakawa-group.github.io/web-site-demos/): spectroscopy, kinetics, reactors and instruments, explained by playing with them.
 
 ## What lives here
 
 ### Laboratory software
 
-Most of the organisation. Control software talks to the instruments of a set-up and runs it: mass flow controllers, heaters, valves, pressure regulators, analysers. Monitoring software watches a running set-up without controlling it. Data software reads what the instruments write and turns it into data that can be analysed.
+Most of the organisation. Control software runs a set-up, monitoring software watches it without controlling it, and data software turns what the instruments write into data that can be analysed.
 
 ### Teaching
 
-Course material and computer exams for the courses the group teaches, at the moment the CH3682A Reactor and Kinetics midterms. These repositories are private.
+Teaching material. These repositories are private.
 
 ### Web and infrastructure
 
-Public pages and the glue between services. So far this is the [demos site](https://urakawa-group.github.io/web-site-demos/).
-
-> [!NOTE]
-> **What about research code?** Models, simulations and analysis code from individual research projects usually stay in their authors' own repositories for now. If such code becomes shared and maintained by the group, it can move here under a `research-` prefix (see [Possible future prefixes](#possible-future-prefixes)).
+The websites above and the glue between services.
 
 ## Repository naming
 
@@ -38,8 +39,8 @@ Public pages and the glue between services. So far this is the [demos site](http
 | element | meaning | examples |
 |---|---|---|
 | `area` | where the software lives | `lab`, `web`, `edu` |
-| `category` | what kind of software it is within that area; for `edu` the course | `control`, `monitoring`, `data`, `site`, `hooks`, `rk` |
-| `name` | the actual name of the project or set-up | `parser`, `b67box2-highpressuresetup` |
+| `category` | what kind of software it is within that area | `control`, `monitoring`, `data`, `site`, `hooks` |
+| `name` | the actual name of the project or set-up | `parser`, `setup1` |
 | `part` | optional; one repository of a project that needs several | `gc-helper` |
 
 > [!NOTE]
@@ -57,25 +58,15 @@ Public pages and the glue between services. So far this is the [demos site](http
 
 | prefix | what it is for | example |
 |---|---|---|
-| `lab-control-` | software that operates equipment or a set-up: instrument drivers, control applications, sequence and recipe runners | `lab-control-b67box2-highpressuresetup` |
+| `lab-control-` | software that operates equipment or a set-up: instrument drivers, control applications, sequence and recipe runners | `lab-control-setup1` |
 | `lab-monitoring-` | software that watches a set-up without controlling it: live dashboards, data loggers, alarms and notifications | `lab-monitoring-setup1` |
 | `lab-data-` | software that handles measured data after the fact: instrument file parsers, conversion, cleaning, processing | `lab-data-parser` |
 | `web-site-` | the group website and other public pages | `web-site-demos` |
 | `web-hooks-` | integrations and automation between services: webhooks, bots, scheduled jobs, notifications | `web-hooks-teams` |
-| `edu-<course>-` | teaching material and computer exams for one course, with a short course name as category | `edu-rk-computer-exam` |
+| `edu-` | teaching material | |
 
 > [!TIP]
 > None of these fit? Propose a new prefix in the same `<area>-<category>-` form before creating the repository, and add it to this table.
-
-### Possible future prefixes
-
-Not in use yet. If shared research code moves into the organisation later, these are the suggested prefixes:
-
-| prefix | what it would be for | example |
-|---|---|---|
-| `research-modeling-` | scientific models: kinetics, thermodynamics, reactor models, fitting of physical models | `research-modeling-kinetics` |
-| `research-analysis-` | analysis and evaluation workflows of research data, figures and reproducible notebooks | `research-analysis-drifts` |
-| `research-simulation-` | numerical simulations and computational studies (e.g. CFD, DFT workflows) | `research-simulation-reactor` |
 
 ### Projects with several repositories
 
@@ -112,9 +103,9 @@ Most repositories are private. Being a member of the organisation alone shows no
 
 | team | gives access to |
 |---|---|
-| `lab` | read access to all `lab-` repositories: set-up control, monitoring and lab data |
-| `edu` | read access to all `edu-` repositories: course material and computer exams |
+| `lab` | read access to all `lab-` repositories |
+| `edu` | read access to all `edu-` repositories |
 
-You need to be in at least the `lab` team to see all lab repositories, and in the `edu` team for the teaching ones. The right to change a repository comes from a child team per set-up, shared library or course, which inherits the read access of its parent. Members find the full team structure and the list of repositories on the organisation's members-only page.
+The right to change a repository comes from a child team, which inherits the read access of its parent. Members find the full team structure and the list of repositories on the organisation's members-only page.
 
 To join the organisation or a team, contact Julius Sommer or Manoj Coppens. For questions about one project, ask its maintainer or open an issue in its repository.
